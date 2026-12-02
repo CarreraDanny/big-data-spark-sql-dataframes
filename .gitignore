@@ -1,0 +1,12 @@
+﻿# Checkpoints de Jupyter y cache de Python
+.ipynb_checkpoints/
+__pycache__/
+
+# Dataset de tweets (~3 GB, supera el limite de GitHub)
+datos/tweets2012/
+
+# Salidas generadas por la practica 2.1
+datos/salida*/
+
+# Copias de seguridad
+*.bak
